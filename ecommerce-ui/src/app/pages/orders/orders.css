@@ -1,0 +1,119 @@
+/* Orders Page Styling */
+
+:host {
+  display: block;
+  min-height: 100vh;
+  background-color: #f8fafc;
+  font-family: Arial, sans-serif;
+}
+
+/* Main Heading */
+h1 {
+  color: #1e293b;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+/* Section Headings */
+h2 {
+  color: #334155;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Order Cards */
+.bg-white {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bg-white:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Form Labels */
+label {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  color: #475569;
+  margin-bottom: 8px;
+}
+
+/* Input Fields */
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #1e293b;
+  background-color: white;
+  box-sizing: border-box;
+}
+
+/* Input Focus */
+input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Buttons */
+button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+/* Place Order Button */
+button[type="submit"] {
+  background-color: #2563eb;
+}
+
+button[type="submit"]:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* Search Order Button */
+button[type="button"] {
+  background-color: #16a34a;
+}
+
+button[type="button"]:hover {
+  background-color: #15803d;
+  transform: translateY(-2px);
+}
+
+/* Order Details */
+p {
+  font-size: 15px;
+  color: #334155;
+  line-height: 1.8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 25px;
+  }
+
+  .bg-white {
+    padding: 18px;
+  }
+
+  button {
+    width: 100%;
+  }
+}

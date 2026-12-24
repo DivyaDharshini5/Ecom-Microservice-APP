@@ -1,0 +1,95 @@
+<div class="max-w-4xl mx-auto p-6">
+
+  <h1 class="text-3xl font-bold mb-6">
+    Inventory Management
+  </h1>
+
+  <div class="grid md:grid-cols-2 gap-6">
+
+    <!-- Add Product -->
+    <div class="bg-white p-6 rounded-xl shadow">
+
+      <h2 class="text-xl font-semibold mb-4">Add Product</h2>
+
+      <form (ngSubmit)="addProduct()">
+
+        <label>Product Name</label>
+
+        <input
+          type="text"
+          name="productName"
+          [(ngModel)]="productName"
+          class="w-full border p-3 rounded mb-4"
+          required
+        />
+
+        <label>Quantity</label>
+
+        <input
+          type="number"
+          name="qty"
+          [(ngModel)]="qty"
+          min="0"
+          step="1"
+          class="w-full border p-3 rounded mb-4"
+          required
+        />
+
+        <button
+          type="submit"
+          class="bg-blue-600 text-white px-5 py-2 rounded">
+          Add Product
+        </button>
+
+      </form>
+
+    </div>
+
+    <!-- Get Product -->
+    <div class="bg-white p-6 rounded-xl shadow">
+
+      <h2 class="text-xl font-semibold mb-4">Get Product</h2>
+
+      <label>Product ID</label>
+
+      <input
+        type="number"
+        [(ngModel)]="searchId"
+        min="1"
+        step="1"
+        class="w-full border p-3 rounded mb-4"
+      />
+
+      <button
+        type="button"
+        (click)="getProduct()"
+        class="bg-green-600 text-white px-5 py-2 rounded">
+        Search
+      </button>
+
+    </div>
+
+  </div>
+
+  @if (message) {
+  <p class="text-green-600 mt-5">{{ message }}</p>
+  }
+
+  @if (error) {
+  <p class="text-red-600 mt-5">{{ error }}</p>
+  }
+
+  @if (product) {
+  <div class="bg-white p-6 rounded-xl shadow mt-6">
+
+    <h2 class="text-xl font-semibold mb-4">Product Details</h2>
+
+    <p>Product ID: {{ product.productId }}</p>
+    <p>Product Name: {{ product.productName }}</p>
+    <p>Quantity: {{ product.qty }}</p>
+    <p>Available: {{ product.available }}</p>
+
+  </div>
+  }
+
+</div>

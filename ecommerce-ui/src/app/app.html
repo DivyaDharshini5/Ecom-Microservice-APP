@@ -1,0 +1,41 @@
+<div class="min-h-screen bg-gray-100">
+
+  <!-- Navigation Bar -->
+  <nav class="bg-slate-900 text-white p-5 shadow-lg">
+
+    <div class="max-w-6xl mx-auto flex flex-wrap justify-between items-center gap-4">
+
+      <h1 class="text-2xl font-bold">
+        E-Commerce Application
+      </h1>
+
+      <div class="flex gap-4">
+
+        <!-- Inventory Page Link -->
+        <a
+          routerLink="/inventory"
+          routerLinkActive="bg-blue-600"
+          class="px-4 py-2 rounded-lg hover:bg-blue-600">
+          Inventory
+        </a>
+
+        <!-- Orders Page Link -->
+        <a
+          routerLink="/orders"
+          routerLinkActive="bg-blue-600"
+          class="px-4 py-2 rounded-lg hover:bg-blue-600">
+          Orders
+        </a>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+  <!-- Display Inventory or Orders Page -->
+  <main>
+    <router-outlet></router-outlet>
+  </main>
+
+</div>
