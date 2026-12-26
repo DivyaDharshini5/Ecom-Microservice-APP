@@ -23,4 +23,9 @@ private final OrderService orderService;
     public Optional getorder (@PathVariable long orderId){
         return orderService.getorder(orderId);
     }
+
+    @GetMapping("/")
+    public String home() {
+        return "Order Service is running successfully!";
+    }
 }
